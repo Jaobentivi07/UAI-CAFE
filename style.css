@@ -13,6 +13,11 @@
     user-select: none;
 }
 
+h5 {
+    color: #38250f;
+    line-height: 20px;
+}
+
 header{
     height: 70px;
     overflow: hidden;
